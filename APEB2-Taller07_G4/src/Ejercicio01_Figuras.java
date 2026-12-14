@@ -12,18 +12,48 @@ import java.util.Scanner;
 
 public class Ejercicio01_Figuras {
     public static void main(String[] args) {
-        int lim;
+        int lim = 0;
         Scanner tcl = new Scanner(System.in);
-        System.out.println("Deme lim: ");
+        System.out.print("Deme lim: ");
         lim = tcl.nextInt();
         for (int i = 1; i <= lim; i++) {
-            for (int j = 0; j <= i; j++) {
-            System.out.println("*");    
+            for (int j = 1; j <= i; j++) {
+                System.out.print("*");
             }
-            System.out.println("");       
+            System.out.println(); 
         }
-    }  
-}
+        for (int i = 1; i <= lim; i++) {
+            int espacios = lim - i;
+            int asteriscos = 2 * i - 1;
+            for (int j = 1; j <= espacios; j++) {
+                System.out.print(" ");
+            }
+            for (int j = 1; j <= asteriscos; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+        for (int i = 1; i <= lim; i++) {
+            for (int e = 1; e <= lim - i; e++) {
+                System.out.print(" ");
+            }
+            for (int j = 1; j <= 2 * i - 1; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+        for (int i = lim - 1; i >= 1; i--) {
+            for (int e = 1; e <= lim - i; e++) {
+                System.out.print(" ");
+            }
+            for (int j = 1; j <= 2 * i - 1; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+        tcl.close();
+    }
+}       
 
 /***
  * EVIDENCIA DEL RUN:
