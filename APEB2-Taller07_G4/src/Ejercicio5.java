@@ -18,15 +18,19 @@ String[] promediosCualitativos = new String[7];
           else
                 promediosCualitativos[j] = " Sobresaliente";
             System.out.println(estudiantes[j] + " Promedio " + promedios[j] + 
-                " Promedio Cualitativo" + promediosCualitativos[j]);
+                " Promedio" + promediosCualitativos[j]);
         }
       
     }
-    
-   
 }
 
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+ *Kimberly Gonzalez Promedio 10.0 Promedio Cualitativo Sobresaliente
+Mark Hogan Promedio 10.0 Promedio Cualitativo Sobresaliente
+Teresa Martinez Promedio 9.1 Promedio Cualitativo Sobresaliente
+Julia Johnson Promedio 7.0 Promedio Cualitativo Bueno
+Mark Cook Promedio 6.1 Promedio Cualitativo Bueno
+Jennifer Manning Promedio 4.0 Promedio Cualitativo Regular
+Juan Vasquez Promedio 8.0 Promedio Cualitativo Bueno
  */
