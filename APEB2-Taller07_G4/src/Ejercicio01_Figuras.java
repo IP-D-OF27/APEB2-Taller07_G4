@@ -57,5 +57,20 @@ public class Ejercicio01_Figuras {
 
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+ * Deme lim: 4
+*
+**
+***
+****
+   *
+  ***
+ *****
+*******
+   *
+  ***
+ *****
+*******
+ *****
+  ***
+   *
  */
