@@ -12,8 +12,7 @@ Por ejemplo, si el usuario decide ingresar 5 marcas; el arreglo solo debe
 * permitir ingresar ese número de elementos.
 Considerar las siguientes excepciones, no se contabilizan dentro del número de
 * elementos, marcas que empiecen con las letras A, C, T."
- * @author SofiaPineda
->>>>>>> a30394c0604565d0e16096effaea4ca961329e7b
+ * @author Noelia, Sofia
  * @version 1.0
  */
 public class Ejercicio03 {

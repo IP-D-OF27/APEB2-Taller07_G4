@@ -1,7 +1,7 @@
 /**
  * Ejercicio 05: "Dado el arreglo; determinar cuantos elementos están arriba de
  * la media aritmética y cuantos están por debajo de la medía aritmética."
- * @author SofiaPineda
+ * @author Sofia, Noelia
  * @version 1.0
  */
 public class Ejercicio5 {
@@ -26,11 +26,11 @@ String[] promediosCualitativos = new String[7];
 
 /***
  * EVIDENCIA DEL RUN:
- *Kimberly Gonzalez Promedio 10.0 Promedio Cualitativo Sobresaliente
-Mark Hogan Promedio 10.0 Promedio Cualitativo Sobresaliente
-Teresa Martinez Promedio 9.1 Promedio Cualitativo Sobresaliente
-Julia Johnson Promedio 7.0 Promedio Cualitativo Bueno
-Mark Cook Promedio 6.1 Promedio Cualitativo Bueno
-Jennifer Manning Promedio 4.0 Promedio Cualitativo Regular
-Juan Vasquez Promedio 8.0 Promedio Cualitativo Bueno
+ *Kimberly Gonzalez Promedio 10.0 Promedio Sobresaliente
+Mark Hogan Promedio 10.0 Promedio Sobresaliente
+Teresa Martinez Promedio 9.1 Promedio Sobresaliente
+Julia Johnson Promedio 7.0 Promedio Bueno
+Mark Cook Promedio 6.1 Promedio Bueno
+Jennifer Manning Promedio 4.0 Promedio Regular
+Juan Vasquez Promedio 8.0 Promedio Bueno
  */
