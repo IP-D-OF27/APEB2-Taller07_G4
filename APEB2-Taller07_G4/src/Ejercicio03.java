@@ -2,16 +2,18 @@
 import java.util.Arrays;
 import java.util.Scanner;
 
+
 /**
- * Ejercicio 03: "Genera una aplicación que permite ingresar valores a un 
- * arreglo de cadenas. El arreglo almacena el número de elementos que el 
- * usuario lo disponga. Se puede plantear el escenario que se ingresan nombres
- * de marcas de vehículos.
-Por ejemplo, si el usuario decide ingresar 5 marcas; el arreglo solo debe 
+ * Ejercicio 03: "Genera una aplicación que permita ingresar valores a un arreglo 
+ * de cadenas. El arreglo almacena el número de elementos que el usuario lo
+ * disponga. Se puede plantear el escenario que se ingresen nombres de marcas
+ * de vehículos.
+Por ejemplo, si el usuario decide ingresar 5 marcas; el arreglo solo debe
 * permitir ingresar ese número de elementos.
-Considere las siguientes excepciones, no se contabilizan dentro
-* del número de elementos, marcas que comiencen con las letras A, C, T."
- * @author Nooelia, Sofia
+Considerar las siguientes excepciones, no se contabilizan dentro del número de
+* elementos, marcas que empiecen con las letras A, C, T."
+ * @author SofiaPineda
+>>>>>>> a30394c0604565d0e16096effaea4ca961329e7b
  * @version 1.0
  */
 public class Ejercicio03 {
@@ -19,6 +21,7 @@ public class Ejercicio03 {
         Scanner tcl = new Scanner(System.in);
         int tamanio = 0;
         String marca;
+
         System.out.print("Dame tamanio: ");
         tamanio = tcl.nextInt();
         String marcas[] = new String[tamanio];
