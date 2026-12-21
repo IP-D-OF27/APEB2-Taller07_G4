@@ -7,35 +7,25 @@ import java.util.Scanner;
  */
 public class Ejercicio02 {
     public static void main(String[] args) {
-        Scanner tcl = new Scanner(System.in);
-        int Lim, a = 0, b = 1, fib = 1, numrs = 2, contP = 1;
-        boolean esPrimo = true;
-        System.out.print("Deme lim: ");
-        Lim = tcl.nextInt();
-        for (int i = 0; i <= Lim; i++) {
-            System.out.print(fib);
-            fib = a + b;
-            a = b;
-            b = fib; 
-        }
-        System.out.println("");
-        while (contP <= Lim){
-            for (int i = 2; i <= numrs; i++) {
-                if (numrs % i != 0){
-                    esPrimo = false;
-                    break;
-                }
-                }
-            if(esPrimo == true){
-                    System.out.println(numrs + ", ");
-                    contP++;
+        Scanner entrada = new Scanner(System.in);
+        System.out.print("Ingrese el límite de términos: ");
+        int limite = entrada.nextInt();
+        int[] primos = {2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47};
+        int fib1 = 1;
+        int fib2 = 1;
+        String cadena = "";
+        for (int i = 0; i < limite; i++) {
+            cadena = cadena + fib1 + "/" + primos[i];
+            if (i < limite - 1) {
+                cadena = cadena + ", ";
             }
-            numrs ++;
-            esPrimo = true;
+            int siguienteFib = fib1 + fib2;
+            fib1 = fib2;
+            fib2 = siguienteFib;
         }
+        System.out.println(cadena);
     }
 }
-
 /***
  * EVIDENCIA DEL RUN:
  * Pegue aquí la evidencia de la ejecución del .java
