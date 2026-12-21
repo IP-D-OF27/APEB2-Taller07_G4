@@ -45,3 +45,8 @@ while(bandera){
         }
     }
 }
+/** EVIDENCIA DEL RUN: Ingrese una letra: k
+ * Coincide con: Kimberly
+Ingrese una letra: E
+Ingrese una letra: A
+Coincide con: Alcides
